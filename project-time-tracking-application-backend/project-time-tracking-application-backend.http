@@ -1,0 +1,6 @@
+@project_time_tracking_application_backend_HostAddress = http://localhost:5085
+
+GET {{project_time_tracking_application_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
